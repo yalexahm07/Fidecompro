@@ -1,0 +1,10 @@
+FACTURA FIDECOMPRO
+Numero de factura: 1
+Fecha: 12/11/2026
+Cliente: Juan
+PRODUCTOS:
+Producto: Arroz
+Cantidad: 1
+Precio: 1500.0
+Subtotal: 1500.0
+TOTAL: 1500.0

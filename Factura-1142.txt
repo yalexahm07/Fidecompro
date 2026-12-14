@@ -1,0 +1,14 @@
+FACTURA FIDECOMPRO
+Numero de factura: 1142
+Fecha: 13 de diciembre 2026
+Cliente: Pedro
+PRODUCTOS:
+Producto: Botella Térmica
+Cantidad: 3
+Precio: 5500.0
+Subtotal: 16500.0
+Producto: Shampoo
+Cantidad: 2
+Precio: 2000.0
+Subtotal: 4000.0
+TOTAL: 20500.0

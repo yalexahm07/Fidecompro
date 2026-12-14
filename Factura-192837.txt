@@ -1,0 +1,14 @@
+FACTURA FIDECOMPRO
+Numero de factura: 192837
+Fecha: 13 de diciembre 2026
+Cliente: Paula
+PRODUCTOS:
+Producto: Cloro
+Cantidad: 2
+Precio: 1200.0
+Subtotal: 2400.0
+Producto: Shampoo
+Cantidad: 3
+Precio: 2000.0
+Subtotal: 6000.0
+TOTAL: 8400.0

@@ -1,0 +1,18 @@
+FACTURA FIDECOMPRO
+Numero de factura: 59483
+Fecha: 09 de diciembre 2026
+Cliente: Camila
+PRODUCTOS:
+Producto: Shampoo
+Cantidad: 2
+Precio: 2000.0
+Subtotal: 4000.0
+Producto: Aceite 
+Cantidad: 4
+Precio: 1100.0
+Subtotal: 4400.0
+Producto: Aceite 
+Cantidad: 1
+Precio: 1100.0
+Subtotal: 1100.0
+TOTAL: 9500.0

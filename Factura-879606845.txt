@@ -1,0 +1,10 @@
+FACTURA FIDECOMPRO
+Numero de factura: 879606845
+Fecha: 09 de diciembre 2026
+Cliente: yalexa
+PRODUCTOS:
+Producto: Arroz
+Cantidad: 1
+Precio: 1300.0
+Subtotal: 1300.0
+TOTAL: 1300.0

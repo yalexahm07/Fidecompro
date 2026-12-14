@@ -1,0 +1,14 @@
+FACTURA FIDECOMPRO
+Numero de factura: 274636
+Fecha: 13 de diciembre 2026
+Cliente: Ricardo
+PRODUCTOS:
+Producto: Aceite 
+Cantidad: 2
+Precio: 1100.0
+Subtotal: 2200.0
+Producto: Shampoo
+Cantidad: 4
+Precio: 2000.0
+Subtotal: 8000.0
+TOTAL: 10200.0

@@ -1,0 +1,14 @@
+FACTURA FIDECOMPRO
+Numero de factura: 5647834
+Fecha: 09 de noviembre de 2026
+Cliente: Yalexa
+PRODUCTOS:
+Producto: Arroz
+Cantidad: 3
+Precio: 1300.0
+Subtotal: 3900.0
+Producto: Detergente
+Cantidad: 1
+Precio: 2000.0
+Subtotal: 2000.0
+TOTAL: 5900.0
